@@ -1,3 +1,4 @@
+alibaba.cdn.steampipe.steamcontent.com
 assets1.xboxlive.cn
 assets2.xboxlive.cn
 blzdist-d3.necdn.leihuo.netease.com
@@ -6,9 +7,11 @@ blzdist-hs.necdn.leihuo.netease.com
 blzdist-ow.necdn.leihuo.netease.com
 blzdist-phx.necdn.leihuo.netease.com
 blzdist-wow.necdn.leihuo.netease.com
+cdn-ali.content.steamchina.com
+cdn-qc.content.steamchina.com
+cdn-ws.content.steamchina.com
 dl.delivery.mp.microsoft.com
 dl.steam.clngaa.com
-dl.steam.ksyna.com
 end-api.shallow.ink
 end.shallow.ink
 epicgames-download1-1251447533.file.myqcloud.com
@@ -16,15 +19,10 @@ lv.queniujq.cn
 st-bak.viv.wanwang.space
 st.dl.bscstorage.net
 st.dl.eccdnx.com
-st.dl.pinyuncloud.com
-steampipe.steamcontent.tnkjmec.com
-steampowered.com.8686c.com
-steamstatic.com.8686c.com
 tlu.dl.delivery.mp.microsoft.com
 trts.baishancdnx.cn
 ubisoftconnect.eo-edgefunctions7.com
 uplaypc-s-ubisoft.cdn.ubionline.com.cn
-wmsjsteam.com
 xz.pphimalayanrt.com
 +.17173.com
 +.17173cdn.com
@@ -102,7 +100,6 @@ xz.pphimalayanrt.com
 +.cgyouxi.com
 +.changyou.com
 +.chunithm.wahlap.com
-+.cm.steampowered.com
 +.cowlevel.net
 +.cy.com
 +.dobest.com
@@ -185,7 +182,6 @@ xz.pphimalayanrt.com
 +.oojsq.com
 +.papegames.cn
 +.papegames.com
-+.pdl.wow.battlenet.com.cn
 +.phira.cn
 +.playcool.com
 +.qiyou.cn
@@ -202,11 +198,7 @@ xz.pphimalayanrt.com
 +.shyxhy.com
 +.sl916.com
 +.steam302.xyz
-+.steamchina.com
-+.steamcontent.com
 +.steampp.net
-+.steamserver.net
-+.steamusercontent.com
 +.tanwan.com
 +.testplus.cn
 +.tgk-wcaime.wahlap.com
