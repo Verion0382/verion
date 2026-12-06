@@ -4,7 +4,7 @@ on:
   schedule:
     # 每天北京时间 12:00 自动运行
     # GitHub Actions 使用 UTC，所以这里是 00:00 UTC
-    - cron: "0 4 * * *"
+    - cron: "0 4 * * 1"
 
   # 允许手动运行
   workflow_dispatch:
